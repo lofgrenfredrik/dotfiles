@@ -19,9 +19,15 @@ brew install mise
 
 ## Symlink config files
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.zshrc  ~/.zshrc
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.gitconfig  ~/.gitconfig
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.gitignore_global  ~/.gitignore_global
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.zsh_aliases  ~/.zsh_aliases
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.zsh_functions  ~/.zsh_functions
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.p10k.zsh  ~/.p10k.zsh
+
 ln -s ~/Repos/lofgrenfredrik/dotfiles/config  ~/.ssh/config
