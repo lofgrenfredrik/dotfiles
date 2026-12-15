@@ -117,3 +117,5 @@ fi
 
 eval "$(zoxide init zsh --cmd cd)"
 eval "$(mise activate zsh)"
+
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi

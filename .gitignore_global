@@ -12,6 +12,7 @@ Thumbs.db
 
 # git
 .idea/
+worktree/*
 
 # Logs
 logs

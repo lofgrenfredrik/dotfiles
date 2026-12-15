@@ -31,3 +31,16 @@ ln -s ~/Repos/lofgrenfredrik/dotfiles/.zsh_functions  ~/.zsh_functions
 ln -s ~/Repos/lofgrenfredrik/dotfiles/.p10k.zsh  ~/.p10k.zsh
 
 ln -s ~/Repos/lofgrenfredrik/dotfiles/config  ~/.ssh/config
+
+## Personal agent skills
+
+Link each skill into the personal skills directory:
+
+```sh
+mkdir -p ~/.agents/skills
+for skill in bug-investigation pair-programming pane wt-clean wt-prr wt-switch; do
+  ln -s "$HOME/Repos/lofgrenfredrik/dotfiles/skills/$skill" "$HOME/.agents/skills/$skill"
+done
+```
+
+If a destination already exists, inspect it before replacing it.
